@@ -113,7 +113,7 @@
 
   <!-- Stats column -->
   <text x="616" y="46" fill="var(--subtle)" font-size="11" font-weight="600" letter-spacing="0.8" class="mono">CURRENT STREAK</text>
-  <text x="616" y="72" fill="var(--accent-2)" font-size="24" font-weight="800" class="sans">3 days</text>
+  <text x="616" y="72" fill="var(--accent-2)" font-size="24" font-weight="800" class="sans">5 days</text>
 
   <text x="758" y="46" fill="var(--subtle)" font-size="11" font-weight="600" letter-spacing="0.8" class="mono">LONGEST STREAK</text>
   <text x="758" y="72" fill="var(--text)" font-size="24" font-weight="800" class="sans">7 days</text>
